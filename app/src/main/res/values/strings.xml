@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DesiGamers</string>
+    <string name="tagline">Play, Chat &amp; Win Together</string>
+    <string name="game_sheep_battle">Sheep Battle Rush</string>
+    <string name="game_blade_master">Blade Master Blitz</string>
+    <string name="game_ludo_clash">Desi Ludo Quick 1v1</string>
+    <string name="game_tap_color">Reflex Rush</string>
+    <string name="game_desi_quiz">Desi Trivia Arena</string>
+</resources>
+

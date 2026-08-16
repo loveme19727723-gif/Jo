@@ -1,0 +1,7 @@
+{
+  "name": "DesiGamers",
+  "description": "All-in-one multiplayer party games, social voice battle arenas, mini-games & live party lounge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
